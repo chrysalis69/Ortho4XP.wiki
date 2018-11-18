@@ -29,7 +29,7 @@ Run `anaconda prompt` from application launcher
 Once ortho4XP is open, click the config button and change the following 2 values:
 
     custom_scenery_dir => <X_plane_ROOT>/Custom Scenery
-    custom_overlay_src => <X_plane_ROOT>/Global Scenery
+    custom_overlay_src => <X_plane_ROOT>/Global Scenery/X-Plane 11 Global Scenery
 
 These settings tells ortho4XP where to put the generated tiles, and from where to build overlays for towns and roads.
 
