@@ -9,7 +9,7 @@ Run `anaconda prompt` from application launcher
 ##### 1. List environments
     conda info --envs
 ##### 2. If there is no ortho4XP environment create a new one
-    conda create ortho4XP python=3.6
+    conda create -n ortho4XP python=3.6
 ##### 3. Activate environment and install requirements
     conda activate ortho4XP
     conda install Pyproj Numpy Gdal Shapely Rtree Pillow
