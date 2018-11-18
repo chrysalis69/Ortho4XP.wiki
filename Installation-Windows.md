@@ -37,3 +37,9 @@ These settings tells ortho4XP where to put the generated tiles, and from where t
 1. The default window is pretty useless, so rather open the map (click the globe/earth button)
 2. Find the tiles you want and mark them with `shift+click`
 3. Once you have all the tiles marked, select everything under `Batch build tiles` and click batch build. You should see logs in the main window as the app is creating the tiles.
+
+## Copy Tiles
+1. You'll have to copy the new tiles to `<X_plane_ROOT>/Custom Scenery` which will be in `<ortho4XP_folder>\Tiles`
+2. Start X-plane
+3. Stop X-plane
+4. Edit <X_plane_ROOT>/Custom Scenery/scenery_packs.ini and move the zOrtho tiles to the bottom, and yOrtho4XP_Overlays just about those.
