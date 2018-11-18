@@ -20,6 +20,7 @@ Unzip ortho4XP somewhere that has enough space, this thing is a space hog once i
 
 ## Running ortho4XP
 Run `anaconda prompt` from application launcher
+
     cd <ortho4XP_folder>
     conda activate ortho4XP
     python Ortho4XP_v130.py
