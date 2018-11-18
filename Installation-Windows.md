@@ -26,11 +26,11 @@ Run `anaconda prompt` from application launcher
 
 ## Configuration
 Once ortho4XP is open, click the config button and change the following 2 values:
-custom_scenery_dir => <X_plane_ROOT>/Custom Scenery
-custom_overlay_src => <X_plane_ROOT>/Global Scenery
+    custom_scenery_dir => <X_plane_ROOT>/Custom Scenery
+    custom_overlay_src => <X_plane_ROOT>/Global Scenery
 These settings tells ortho4XP where to put the generated tiles, and from where to build overlays for towns and roads.
 
 ## Generating Maps
-The default window is pretty useless, so rather open the map (click the globe/earth button)
-Find the tiles you want and mark them with `shift+click`
-Once you have all the tiles marked, select everything under `Batch build tiles` and click batch build. You should see logs in the main window as the app is creating the tiles.
+1. The default window is pretty useless, so rather open the map (click the globe/earth button)
+2. Find the tiles you want and mark them with `shift+click`
+3. Once you have all the tiles marked, select everything under `Batch build tiles` and click batch build. You should see logs in the main window as the app is creating the tiles.
